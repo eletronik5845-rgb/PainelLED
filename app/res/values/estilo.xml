@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<color name="tinta">#14213D</color>
+<style name="Base" parent="@android:style/Theme.Material.Light.DarkActionBar">
+<item name="android:colorPrimary">@color/tinta</item>
+<item name="android:colorPrimaryDark">@color/tinta</item>
+<item name="android:colorAccent">#1F4E9E</item>
+</style>
+<style name="Tema" parent="Base"/>
+</resources>

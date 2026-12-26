@@ -1,0 +1,21 @@
+# Só entra o que está liberado aqui. Chave, senhas, capturas, cópias das
+# placas, APKs e o material de estudo do app original ficam só no PC.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/build.sh
+!/app/
+!/verif/
+/verif/*
+!/verif/bancada/
+/verif/bancada/*
+!/verif/bancada/src/
+!/verif/bancada/testar.sh
+!/verif/lista/
+/verif/lista/*
+!/verif/lista/src/
+*.keystore
+*.jks
+senha*.txt
